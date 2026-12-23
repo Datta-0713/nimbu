@@ -1,0 +1,2 @@
+import{a as o}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-IIDI27EX.mjs";import{a as r}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-SWYZG2NI.mjs";import{e as t}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-WLHSDIGQ.mjs";var e=t(r(),1);function a(){return(0,e.useContext)(o)}export{a};
+//# sourceMappingURL=http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-PNVNNUDT.mjs.map

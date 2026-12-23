@@ -1,0 +1,2 @@
+import{a as s}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-SWYZG2NI.mjs";import{e as c}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-WLHSDIGQ.mjs";var o=c(s()),r=(t,e)=>{(0,o.useEffect)(()=>{let u=setTimeout(()=>{t&&e.current?.focus()},50);return()=>clearTimeout(u)},[t,e])};export{r as a};
+//# sourceMappingURL=http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-XKKAT6JD.mjs.map

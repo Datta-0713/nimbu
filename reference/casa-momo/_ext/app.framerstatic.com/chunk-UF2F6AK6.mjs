@@ -1,0 +1,2 @@
+import{a as r}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-BWOBSYK2.mjs";import{a}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-SWYZG2NI.mjs";import{e as s}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-WLHSDIGQ.mjs";var e=s(a(),1);var n=(0,e.createContext)(null);n.displayName="EngineContext";function d(){let o=(0,e.useContext)(n);if(o)return o;let t=r();if(t)return t;throw new Error("EngineContext is not initialized")}export{n as a,d as b};
+//# sourceMappingURL=http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-UF2F6AK6.mjs.map

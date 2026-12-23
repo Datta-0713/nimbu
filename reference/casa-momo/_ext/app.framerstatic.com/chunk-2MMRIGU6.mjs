@@ -1,0 +1,2 @@
+import{cb as o,db as n}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-H7JI6G32.mjs";function c(e){return[e.toolStore,e.scopeStore,e.chromeStore,e.overlayStore]}function p(e){if(e.chromeStore.mainView!==0&&e.chromeStore.mainView!==3)return;let r=e.scopeStore.active,t=e.overlayStore.editModeActive&&e.chromeStore.mainView===0;if(i(r))return t?"componentOverlayEditMode":"component"}function i(e){return o(e)||n(e)}export{c as a,p as b,i as c};
+//# sourceMappingURL=http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-2MMRIGU6.mjs.map

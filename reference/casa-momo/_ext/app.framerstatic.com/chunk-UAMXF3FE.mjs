@@ -1,0 +1,2 @@
+import{b as s}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-AP5M2FJ2.mjs";import{a as f}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-SWYZG2NI.mjs";import{e as o}from"http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-WLHSDIGQ.mjs";var e=o(f(),1);function l(r){let t=(0,e.useRef)(r);return(0,e.useInsertionEffect)(()=>{t.current=r},[r]),s((...n)=>{let u=t.current;return u(...n)},[])}export{l as a};
+//# sourceMappingURL=http://127.0.0.1:3110/_ext/app.framerstatic.com/chunk-UAMXF3FE.mjs.map
